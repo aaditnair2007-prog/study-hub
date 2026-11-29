@@ -1,0 +1,12 @@
+# personal data and generated output
+_study-hub/tracker.json
+_study-hub/calendar.json
+_study-hub/subjects/
+_study-hub/pdf/
+_study-hub/Study Hub.html
+_study-hub/cache.nosync/
+.DS_Store
+__pycache__/
+*.pdf
+*.pptx
+*.docx
